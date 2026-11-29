@@ -1,0 +1,37 @@
+{
+  "version": "26.1.1",
+  "notes": "TODO",
+  "pub_date": "2026-11-29T14:03:18.817Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://github.com/forensicxlab/thanatology/releases/download/v26.1.1/thanatology.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdWs2MmJhZUVUZllmcGpoRVRnMUY0UW1LeS9mdUhFby9LVG1HQ01MaTlpZitVdlNCMjd2TWhjRWw0SnNmdlB3dTIySi9JSGdQZHVDanoyRVZOVFF5NTBlbU51TkEzcUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODAwOTUzCWZpbGU6dGhhbmF0b2xvZ3kuYXBwLnRhci5nego0TkhBeFJSZUVIOU1nSVIrbkhvaWlkeUg5R3gwbklDaXduNGZ1dXh2OFlPaVJhTmp1Tk1zaTluK084Y1BjMUhwZVJtclA2cWlXbkx4UFFyRXd0NEdEZz09Cg=="
+    },
+    "windows-x86_64": {
+      "url": "https://github.com/forensicxlab/thanatology/releases/download/v26.1.1/thanatology_26.1.1_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdWs2MmJhZUVUZldOWjV1TkNKdjlWd1JRMk54MUZESHpOVUF0RHZIVXFnK2dSdHphdkJoREw1ckpyZ3FtS0N4WjFrMEJzRVRuQ3A4dnYwVUNzRGlpNGNBY1g4Q3UyekEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODAwMTU1CWZpbGU6dGhhbmF0b2xvZ3lfMjYuMS4xX3g2NC1zZXR1cC5leGUKM0FRcHZJT0hYOEhJR2VOVFV6VDJ5WTRyRTRUZTQ1SFQzV2lEd1lJbUkvaGZEamJlUm5IZ0VRZ2pjZkQrR3hINE1ONEV3aUUvYXNwTVl2dFliTEVNQlE9PQo="
+    },
+    "linux-x86_64": {
+      "url": "https://github.com/forensicxlab/thanatology/releases/download/v26.1.1/thanatology_26.1.1_amd64.AppImage",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdWs2MmJhZUVUZlllT3QxQWFXSGxhSDVVd3ViT2xWYUQ1dHZhZk40Mnc4dFhyeXJBRzA4RGlxRlR3cUhlTlNMblJ1akVCK3U4Z1FtS3JESGk5OS9kVjh6bVM5T1Q1ZXdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzk5ODcxCWZpbGU6dGhhbmF0b2xvZ3lfMjYuMS4xX2FtZDY0LkFwcEltYWdlClVjc1JocWJWMVR3WXpJWWN6NzVUSGpSZGJDYnFRTkVpa0ZDUEhtVTUxQlorNjZ3ZmtXemM2Y0k3R3g0NnRLOXV2Z3IzaTd6T2c4ZjE2dmlOeXY4L0FRPT0K"
+    }
+  },
+  "downloads": {
+    "macos": {
+      "filename": "thanatology_26.1.1_aarch64.dmg",
+      "url": "https://github.com/forensicxlab/thanatology/releases/download/v26.1.1/thanatology_26.1.1_aarch64.dmg"
+    },
+    "windows": {
+      "filename": "thanatology_26.1.1_x64-setup.exe",
+      "url": "https://github.com/forensicxlab/thanatology/releases/download/v26.1.1/thanatology_26.1.1_x64-setup.exe"
+    },
+    "appimage": {
+      "filename": "thanatology_26.1.1_amd64.AppImage",
+      "url": "https://github.com/forensicxlab/thanatology/releases/download/v26.1.1/thanatology_26.1.1_amd64.AppImage"
+    },
+    "deb": {
+      "filename": "thanatology_26.1.1_amd64.deb",
+      "url": "https://github.com/forensicxlab/thanatology/releases/download/v26.1.1/thanatology_26.1.1_amd64.deb"
+    }
+  }
+}
