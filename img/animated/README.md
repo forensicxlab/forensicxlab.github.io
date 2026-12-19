@@ -13,3 +13,7 @@ binary characters (`text122`). Both exports add room around the artwork for moti
 
 The `data-part` attributes identify the animated groups. Animation and reduced-motion
 rules live in `src/components/HomepageFeatures/styles.module.css`.
+
+Thanatology parts: `flight`, `left-wing`, `right-wing` and `eyes` (group
+`home-thanatology-390`, the two eye paths; glows and blinks). Exhume parts:
+`binary`, `ground` and `shovel`.
